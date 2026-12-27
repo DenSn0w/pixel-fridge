@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #3a2835;
+  --ink-soft: #6f5666;
+  --paper: #fffaf0;
+  --cream: #f6efe2;
+  --cream-dark: #e9dcc6;
+  --mint: #9ad8bd;
+  --coral: #ee7d76;
+  --butter: #f7d66d;
+  --sky: #9fd0f5;
+  --sage: #8bc34a;
+  --font-pixel: 'Pixelify Sans', 'Courier New', monospace;
+  --font-pixel-title: 'Press Start 2P', 'Pixelify Sans', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-pixel);
+  color: var(--ink);
+  background-color: var(--cream);
+  background-image:
+    linear-gradient(45deg, rgba(214, 195, 165, 0.28) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(214, 195, 165, 0.28) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(214, 195, 165, 0.28) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(214, 195, 165, 0.28) 75%);
+  background-size: 32px 32px;
+  background-position: 0 0, 0 16px, 16px -16px, -16px 0;
+  overscroll-behavior-y: contain;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-pixel);
+}
+
+.font-pixel-title {
+  font-family: var(--font-pixel-title);
+}
+
+.pixel-crisp {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.pixel-panel {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow:
+    inset 3px 3px 0 rgba(255, 255, 255, 0.85),
+    inset -3px -3px 0 rgba(120, 92, 108, 0.16),
+    4px 4px 0 var(--ink);
+}
+
+.pixel-panel-sm {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.85),
+    inset -2px -2px 0 rgba(120, 92, 108, 0.14),
+    2px 2px 0 var(--ink);
+}
+
+.pixel-btn {
+  border: 2px solid var(--ink);
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.55),
+    inset -2px -2px 0 rgba(58, 40, 53, 0.18),
+    2px 2px 0 var(--ink);
+  transition: transform 60ms steps(2), box-shadow 60ms steps(2);
+  cursor: pointer;
+}
+
+.pixel-btn:hover {
+  filter: brightness(1.03);
+}
+
+.pixel-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow:
+    inset 2px 2px 0 rgba(58, 40, 53, 0.16),
+    0 0 0 var(--ink);
+}
+
+.pixel-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.pixel-input {
+  background: #fffdf7;
+  border: 2px solid var(--ink);
+  box-shadow: inset 2px 2px 0 rgba(58, 40, 53, 0.12);
+  color: var(--ink);
+  outline: none;
+}
+
+.pixel-input:focus {
+  border-color: #d96b64;
+  box-shadow:
+    inset 2px 2px 0 rgba(58, 40, 53, 0.08),
+    0 0 0 2px rgba(238, 125, 118, 0.35);
+}
+
+.pixel-fridge-shell {
+  border: 4px solid var(--ink);
+  box-shadow:
+    inset 4px 4px 0 rgba(255, 255, 255, 0.55),
+    inset -4px -4px 0 rgba(58, 40, 53, 0.18),
+    6px 6px 0 rgba(58, 40, 53, 0.9);
+}
+
+/* Pixel glass ledge */
+.pixel-glass-ledge {
+  height: 9px;
+  border-top: 2px solid #ffffff;
+  border-bottom: 2px solid #3a2835;
+  background: repeating-linear-gradient(
+    90deg,
+    #ccecf7 0px,
+    #ccecf7 20px,
+    #e9f9ff 20px,
+    #e9f9ff 28px
+  );
+  box-shadow: 0 3px 0 rgba(58, 40, 53, 0.12);
+}
+
+/* Freezer frosted ledge */
+.pixel-ice-ledge {
+  height: 9px;
+  border-top: 2px solid #f4fcff;
+  border-bottom: 2px solid #3a2835;
+  background: repeating-linear-gradient(
+    90deg,
+    #b7e0fa 0px,
+    #b7e0fa 18px,
+    #e2f4ff 18px,
+    #e2f4ff 26px
+  );
+}
+
+/* Door pocket rail */
+.pixel-door-rail {
+  height: 16px;
+  border-top: 2px solid #3a2835;
+  border-bottom: 2px solid #3a2835;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(232, 245, 250, 0.85) 60%,
+    rgba(195, 224, 236, 0.92) 100%
+  );
+}
+
+/* Hide scrollbars cleanly on horizontal shelves */
+.shelf-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(58, 40, 53, 0.25) transparent;
+}
+
+.shelf-scroll::-webkit-scrollbar {
+  height: 5px;
+}
+
+.shelf-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.shelf-scroll::-webkit-scrollbar-thumb {
+  background: rgba(58, 40, 53, 0.25);
+}
+
+/* Cozy pixel animations */
+@keyframes pixel-float {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.92;
+  }
+  50% {
+    transform: translateY(-4px);
+    opacity: 0.55;
+  }
+}
+
+@keyframes pixel-pop {
+  0% {
+    transform: scale(0.84) translateY(-6px);
+  }
+  60% {
+    transform: scale(1.06) translateY(1px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes pixel-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(247, 214, 109, 0.9);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(247, 214, 109, 0.25);
+  }
+}
+
+.animate-pixel-float {
+  animation: pixel-float 1.6s steps(4) infinite;
+}
+
+.animate-pixel-pop {
+  animation: pixel-pop 220ms ease-out;
+}
+
+.animate-pixel-pulse {
+  animation: pixel-pulse 1.1s steps(2) infinite;
+}
