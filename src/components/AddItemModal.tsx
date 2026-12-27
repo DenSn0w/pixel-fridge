@@ -108,7 +108,7 @@ export function AddItemModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between">
-          <h2 className="font-pixel-title text-[10px]">ПОЛОЖИТЬ ПРОДУКТ</h2>
+          <h2 className="font-pixel-title text-sm">ПОЛОЖИТЬ ПРОДУКТ</h2>
           <button
             type="button"
             onClick={onClose}
@@ -265,7 +265,7 @@ export function AddItemModal({
               >
                 −
               </button>
-              <span className="font-pixel-title text-sm min-w-[44px] text-center">
+              <span className="font-pixel-title text-base min-w-[44px] text-center">
                 {qtyValue}
               </span>
               <button

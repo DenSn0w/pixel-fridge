@@ -64,7 +64,7 @@ export function MagnetDrawerModal({
         {/* Cute red pixel magnet pin at top */}
         <div className="absolute -top-4 left-1/2 -translate-x-1/2 flex items-center gap-1 bg-[#e35b5b] border-2 border-[#3a2835] px-2 py-0.5 shadow-[2px_2px_0_#3a2835]">
           <PixelSprite sprite={UI_SPRITES.magnet} size={18} />
-          <span className="font-pixel-title text-[8px] text-white">ЛИСТОК</span>
+          <span className="font-pixel-title text-[11px] text-white">ЛИСТОК</span>
         </div>
 
         <div className="flex items-center justify-between gap-2">

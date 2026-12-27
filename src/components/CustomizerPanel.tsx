@@ -33,7 +33,7 @@ export function CustomizerPanel({
       <div className="pixel-panel p-3 bg-[#fffaf0] flex flex-col gap-3">
         <div className="flex items-center justify-between gap-2">
           <div>
-            <h2 className="font-pixel-title text-[10px] text-[#3a2835]">
+            <h2 className="font-pixel-title text-sm text-[#3a2835]">
               КОНСТРУКТОР
             </h2>
             <p className="text-xs text-[#6f5666] mt-0.5">

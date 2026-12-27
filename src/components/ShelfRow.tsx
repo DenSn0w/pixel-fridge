@@ -335,7 +335,7 @@ export function ShelfRow({
               )}
 
               {/* Name label */}
-              <span className="text-[10px] leading-[1.05] font-bold text-[#3a2835] truncate w-full text-center mt-0.5">
+              <span className="text-[11px] leading-[1.1] font-semibold text-[#3a2835] truncate w-full text-center mt-0.5">
                 {item.name}
               </span>
             </button>

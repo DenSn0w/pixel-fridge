@@ -137,7 +137,7 @@ export function ItemDetailModal({
               >
                 −
               </button>
-              <span className="font-pixel-title text-lg min-w-[60px] text-center">
+              <span className="font-pixel-title text-xl min-w-[60px] text-center">
                 {item.qtyValue}
               </span>
               <button

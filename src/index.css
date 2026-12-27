@@ -11,8 +11,8 @@
   --butter: #f7d66d;
   --sky: #9fd0f5;
   --sage: #8bc34a;
-  --font-pixel: 'Pixelify Sans', 'Courier New', monospace;
-  --font-pixel-title: 'Press Start 2P', 'Pixelify Sans', monospace;
+  --font-pixel: 'Rubik', system-ui, -apple-system, sans-serif;
+  --font-pixel-title: 'Pixelify Sans', 'Rubik', sans-serif;
 }
 
 * {
@@ -47,6 +47,8 @@ textarea {
 
 .font-pixel-title {
   font-family: var(--font-pixel-title);
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .pixel-crisp {

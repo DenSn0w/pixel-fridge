@@ -88,7 +88,7 @@ export function SettingsModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between">
-          <h2 className="font-pixel-title text-[10px]">ДОМ И ПРОФИЛЬ</h2>
+          <h2 className="font-pixel-title text-sm">ДОМ И ПРОФИЛЬ</h2>
           <button
             type="button"
             onClick={onClose}

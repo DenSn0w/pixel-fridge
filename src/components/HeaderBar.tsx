@@ -56,7 +56,7 @@ export function HeaderBar({
             <PixelSprite sprite={avatar.sprite} size={28} />
           </button>
           <div className="min-w-0">
-            <h1 className="font-pixel-title text-[10px] sm:text-[11px] leading-tight text-[#3a2835] truncate">
+            <h1 className="font-pixel-title text-[15px] sm:text-base leading-tight text-[#3a2835] truncate">
               {householdName}
             </h1>
             <div className="flex items-center gap-1.5 mt-1 flex-wrap">

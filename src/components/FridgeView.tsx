@@ -252,7 +252,7 @@ export function FridgeView({
               className="w-3 h-3 border-2 border-[#3a2835] inline-block"
               style={{ backgroundColor: '#f7d66d' }}
             />
-            <span className="font-pixel-title text-[8px] text-[#3a2835]/80 tracking-wider ml-1">
+            <span className="font-pixel-title text-[11px] text-[#3a2835]/80 tracking-wider ml-1">
               {activeTab === 'body' ? 'CHILL·OS' : 'DOOR·SIDE'}
             </span>
           </div>
